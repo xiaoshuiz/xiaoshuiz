@@ -30,8 +30,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
         env:
-          # 关键点：这里直接使用 GH_TOKEN，这样贪吃蛇就能读取私有仓库贡献了！
-          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
           
       # push the content of <build_dir> to a branch
       - name: push github-contribution-grid-snake.svg to the output branch
@@ -39,6 +38,8 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
+          dry_run: ${{ github.ref != 'refs/heads/main' }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
 
