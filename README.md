@@ -33,9 +33,9 @@
 <p align="center"><sub>🤖 <b>AI &amp; Agents</b></sub></p>
 
 <p align="center">
-  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="88" height="20" alt="Codex"></a>
-  <a href="https://claude.com/product/claude-code"><img src="./assets/claude-code.svg" width="88" height="20" alt="Claude Code"></a>
-  <a href="https://gemini.google/overview/"><img src="./assets/gemini.svg" width="88" height="20" alt="Gemini"></a>
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" width="80" height="20" alt="Codex"></a>
+  <a href="https://claude.com/product/claude-code"><img src="./assets/claude-code.svg" width="80" height="20" alt="Claude Code"></a>
+  <a href="https://gemini.google/overview/"><img src="./assets/gemini.svg" width="80" height="20" alt="Gemini"></a>
 </p>
 
 <p align="center">
