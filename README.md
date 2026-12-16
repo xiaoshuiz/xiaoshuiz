@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:2d1b69,35:8a2be2,70:ff69b4,100:22d3ee&text=Hi+here%2C+I%27m+Channon&fontColor=ffffff&fontSize=38&fontAlign=50&fontAlignY=38&desc=TypeScript%20x%20React%20x%20Vue%20x%20Node.js&descAlign=50&descAlignY=58"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:2d1b69,35:8a2be2,70:ff69b4,100:22d3ee&text=Hi+here%2C+I%27m+Channon&fontColor=ffffff&fontSize=38&fontAlign=50&fontAlignY=38"
     alt="Channon profile header"
   />
 </div>
